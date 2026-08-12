@@ -1,0 +1,187 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    }
+    
+    body{
+    
+    background:#7b869a;
+    font-family:Poppins,sans-serif;
+    
+    }
+    
+    .landing{
+    
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:30px 0;
+    
+    }
+    
+    .banner{
+    
+    position:relative;
+    
+    }
+    
+    .banner img{
+    
+    width:100%;
+    display:block;
+    
+    }
+    
+    .overlay{
+    
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,.35);
+    
+    }
+    
+    .banner h1{
+    
+    position:absolute;
+    top:50%;
+    left:50%;
+    
+    transform:translate(-50%,-50%);
+    
+    font-size:6vw;
+    font-family:Orbitron;
+    font-weight:800;
+    
+    color:white;
+    
+    letter-spacing:5px;
+    
+    }
+    
+    .descricao{
+    
+    max-width:900px;
+    margin:25px auto 60px;
+    text-align:center;
+    
+    color:white;
+    
+    line-height:1.7;
+    
+    }
+    
+    .conteudo{
+    
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:50px;
+    
+    margin-bottom:60px;
+    
+    }
+    
+    .imagem-esquerda{
+    
+    flex:1;
+    
+    }
+    
+    .imagem-esquerda img{
+    
+    width:100%;
+    
+    }
+    
+    .texto-direita{
+    
+    flex:1;
+    color:white;
+    line-height:1.8;
+    
+    }
+    
+    .texto-direita p{
+    
+    margin-bottom:15px;
+    
+    }
+    
+    .rodape-topo{
+    
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+    
+    gap:60px;
+    
+    }
+    
+    .texto-final{
+    
+    flex:1;
+    color:white;
+    
+    }
+    
+    .texto-final h2{
+    
+    margin-top:120px;
+    
+    font-family:Orbitron;
+    
+    font-size:45px;
+    
+    }
+    
+    .imagem-final{
+    
+    flex:1;
+    display:flex;
+    justify-content:flex-end;
+    
+    }
+    
+    .imagem-final img{
+    
+    width:70%;
+    
+    }
+    
+    @media(max-width:900px){
+    
+    .conteudo,
+    .rodape-topo{
+    
+    flex-direction:column;
+    
+    }
+    
+    .imagem-final{
+    
+    justify-content:center;
+    
+    }
+    
+    .imagem-final img{
+    
+    width:100%;
+    
+    }
+    
+    .texto-final h2{
+    
+    margin-top:40px;
+    
+    font-size:35px;
+    
+    }
+    
+    .banner h1{
+    
+    font-size:12vw;
+    
+    }
+    
+    }
